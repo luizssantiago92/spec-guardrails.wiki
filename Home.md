@@ -26,11 +26,11 @@ Agents are good at generating code and bad at knowing when to stop. The harness 
 
 | Page | Read when |
 | --- | --- |
-| [[How-it-works]] | You want the Specify → Verify flow |
-| [[Gates-and-guarantees]] | You want what gates block (and what they don't) |
-| [[Token-efficiency]] | You care about context cost |
-| [[Quick-start]] | You want a 10-minute first run |
-| [[FAQ]] | You have a concrete question |
+| [[2. How-it-works]] | You want the Specify → Verify flow |
+| [[3. Gates-and-guarantees]] | You want what gates block (and what they don't) |
+| [[4. Token-efficiency]] | You care about context cost |
+| [[5. Quick-start]] | You want a 10-minute first run |
+| [[6. FAQ]] | You have a concrete question |
 
 ## Links
 
