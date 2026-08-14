@@ -47,11 +47,11 @@ If the report still lists open gaps, it isn’t done.
 
 - **No Python?** Skills still guide the agent; install Python 3 when you want the automatic gate scripts.  
 - **Agent ignores the harness?** Point it at `.cursor/skills/agent-architecture.md` and say “follow this”.  
-- **Want the big picture?** → [[2. How-it-works]]  
-- **Want the brakes explained?** → [[3. Gates-and-guarantees]]  
+- **Want the big picture?** → [[How-it-works]]  
+- **Want the brakes explained?** → [[Gates-and-guarantees]]  
 
 ## Next
 
-- Save money on context → [[T4. oken-efficiency]]  
-- Common questions → [[6. FAQ]]  
+- Save money on context → [[Token-efficiency]]  
+- Common questions → [[FAQ]]  
 - Back → [[Home]]
