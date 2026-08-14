@@ -1,5 +1,3 @@
-# Quick start
-
 Get from zero to “the harness is watching” in about ten minutes.
 
 ## 1. Install
