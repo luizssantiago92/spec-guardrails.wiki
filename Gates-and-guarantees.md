@@ -1,5 +1,3 @@
-# Gates and guarantees
-
 Gates are the harness’s **brakes**.
 
 Skills tell the agent *how* to work. Gates check that the paperwork is actually there before the agent moves on or says “we’re done”.
