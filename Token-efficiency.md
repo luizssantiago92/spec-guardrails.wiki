@@ -1,5 +1,3 @@
-# Token efficiency
-
 AI chats bill you for **everything sitting in the window** — not just the clever answer.
 
 A common mistake is to paste the entire “agent manual” into every turn. That feels thorough. It’s also expensive and noisy.
