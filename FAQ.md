@@ -1,5 +1,3 @@
-# FAQ
-
 Short answers to the questions people ask first.
 
 ## What is this, in one sentence?
