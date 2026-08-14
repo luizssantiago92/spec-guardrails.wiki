@@ -1,41 +1,69 @@
-# Spec-Driven Harness
+# How it works
 
-**A seatbelt for AI coding agents.**
+Think of the harness as a **seatbelt for an AI coding agent**.
 
-Agents are great at writing code and terrible at knowing when to stop. This harness gives them a simple loop: agree on the goal, break it into small jobs, prove each job, then let a fresh review ask for proof — not “trust me”.
+Without it, the agent often jumps straight into code, says “done”, and leaves you with half-finished work. With it, the agent has to **write down the goal, break the work into clear steps, prove each step, and only then call it finished**.
 
-It is not another pile of prompts. If the write-up is incomplete or there is no real test evidence, the agent is supposed to **stop and fix it** before saying the feature is done.
+## The simple idea
 
-Works with **Cursor** and **Claude Code**. Install once; the project remembers where you left off.
+1. **Say what you want** (a short written goal)
+2. **Break it into small jobs** (tasks an agent can finish in one go)
+3. **Build one job at a time** (with a real check that it worked)
+4. **Have a second pass review it** (not the same “mind” that wrote the code)
 
-## Install
+If any of those steps is incomplete, the harness **stops the agent** until it’s fixed.
 
-    npx @luizsantiago/agentic-harness install
+## The journey (in plain words)
 
-Re-run anytime to refresh the playbook. Your notes and decisions in `.specs/` stay put.
+### 1. Specify — “What are we building?”
 
-## Why people use it
+You and the agent agree on the outcome in writing: who it’s for, what must happen, what’s out of scope.
 
-1. **Only as deep as the work needs** — a typo fix stays light; a big feature gets more ceremony  
-2. **Brakes that actually fire** — incomplete paperwork fails a check, not a vibe  
-3. **Cheaper chats** — the agent opens **this step’s guide**, not the whole manual (~70% less skill text on a planning turn)  
-4. **Someone else checks the homework** — the writer of the code is not the only one who gets to say “done”  
-5. **Extra care when risk is high** — short security / QA looks, or a human walkthrough, only when it matters — **one guide at a time**  
-6. **Clearer asks** — sharp goals, a small job list, a “may I commit?” pause before each check-in  
-7. **Optional polish** — tidy the code without changing behavior, or a ship checklist when you ask — still one guide at a time  
+No vague “make auth better”. Clear “when the user logs in with a valid password, they get a session” — and the same sharpness for errors and always-on rules.
 
-## Start here
+### 2. Discuss / Design — only when needed
 
-| Page | Read when |
-| --- | --- |
-| [[How-it-works]] | You want the story from goal → done |
-| [[Gates-and-guarantees]] | You want what the brakes catch (and what they don’t) |
-| [[Token-efficiency]] | You care about chat cost / context |
-| [[Quick-start]] | You want ten minutes to first success |
-| [[FAQ]] | You have a concrete question |
+If something is unclear or the design is big, you pause and decide. Small fixes skip this. Big features don’t.
 
-## Links
+### 3. Tasks — “What’s the shopping list?”
 
-- [README](https://github.com/luizssantiago92/spec-driven-harness#readme) (technical detail)
-- [npm `@luizsantiago/agentic-harness`](https://www.npmjs.com/package/@luizsantiago/agentic-harness)
-- Gate contract for maintainers: [`prd/gate-stability.md`](https://github.com/luizssantiago92/spec-driven-harness/blob/main/prd/gate-stability.md)
+The work becomes a list of small, checkable jobs: which files change, how we’ll know it’s done, what depends on what. A short coverage table maps each goal to a job and a test so nothing important is left without an owner.
+
+Two agents won’t edit the same file at the same time unless the list says they should wait for each other.
+
+### 4. Execute — “Do the next job only”
+
+The agent picks **one** task, writes a test for the outcome, implements it, runs your project’s checks, and commits only if that still matches the job. Then the next task. No giant mystery PR.
+
+When the work is bigger, it may offer a short **simplify** pass (cleaner code, same behavior) — only if you want it.
+
+### 5. Verify — “Would a stranger believe this is done?”
+
+A fresh review looks at the original goals and asks for **proof** (links to real tests), not confidence. If something’s still open, it’s a fail — not a soft “mostly fine”.
+
+On bigger or riskier work the verifier may also, **one guide at a time**:
+
+- a short **security** look (auth, payments, private data) — not a full pentest  
+- a **QA** focus for multi-step screens  
+- a **walkthrough** script you can click through  
+
+Tiny or backend-only changes skip those extras. Optional **ship-ready** is only when you ask to go live — and it never pushes for you without an explicit go-ahead.
+
+## What you get day to day
+
+- Fewer “it works in the chat” moments  
+- Clearer handoffs between sessions (the project remembers where it left off)  
+- Less wasted AI context: the agent loads **this step’s guide**, not a giant manual every time  
+- Install once — same feel on Cursor or Claude  
+
+## What it does *not* do
+
+It doesn’t replace your taste about product quality or whether a test is “smart enough”.  
+It **does** stop the agent from skipping the boring-but-important paperwork that keeps software honest.
+
+## Next
+
+- New here? → [[Quick-start]]  
+- Want the “stop rules”? → [[Gates-and-guarantees]]  
+- Care about cost? → [[Token-efficiency]]  
+- Back → [[Home]]
