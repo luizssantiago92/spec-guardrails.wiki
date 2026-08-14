@@ -26,13 +26,19 @@ No. It means the **forms and proof links** look complete. You still judge produc
 
 No. They load on **Complex** work or clear risk (auth, PII, multi-step UI, etc.), **one at a time** (AppSec then QA). Tiny fixes skip them.
 
+## Does every spec have to look like EARS? Does every tasks file need the coverage table?
+
+The gate **requires** `SHALL` or `MUST` on each criterion. The EARS patterns (WHEN / IF / WHILE / always-on) are the recommended shape — missing them is a **warning**, not a hard fail.
+
+The **Test Coverage Matrix** and Execute **adequacy A–D** (does the test match the job, files, command, spec?) are authoring checklists. The Python tasks/state gates already cover REQ↔task and evidence; they do not parse those extra headings.
+
 ## What is “Author ≠ verifier”?
 
 The agent that wrote the code shouldn’t be the only one declaring victory. Verify is a fresh pass that asks for evidence, not confidence.
 
 ## Why do you talk about tokens so much?
 
-Because dumping the whole manual into every chat wastes money and attention. The harness tells the agent to load **this step’s guide**, not the entire shelf. See [[4. Token-efficiency]].
+Because dumping the whole manual into every chat wastes money and attention. The harness tells the agent to load **this step’s guide**, not the entire shelf. See [[Token-efficiency]].
 
 ## Can two agents work in parallel?
 
@@ -54,7 +60,7 @@ Same command. Skills and gates refresh; your feature memory stays.
 
 ## Next
 
-- First run → [[5. Quick-start]]  
-- The story → [[2. How-it-works]]  
-- The brakes → [[3. Gates-and-guarantees]]  
+- First run → [[Quick-start]]  
+- The story → [[How-it-works]]  
+- The brakes → [[Gates-and-guarantees]]  
 - Home → [[Home]]
