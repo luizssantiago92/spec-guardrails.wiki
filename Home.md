@@ -21,16 +21,17 @@ Agents are good at generating code and bad at knowing when to stop. The harness 
 3. **Progressive disclosure** — load the current phase, not the whole skill kit (~70% fewer skill tokens per plan turn vs a full dump; ~80% less on a typical Medium feature vs naive full reloads)
 4. **Author ≠ verifier** — Verify runs in a clean context with test-path evidence
 5. **Risk-sized Verify** — OWASP checklist always; AppSec / QA / walkthrough only when the feature warrants it
+6. **Clearer specs and jobs** — EARS-shaped criteria, a REQ↔test table on Tasks, a short “may I commit?” check on Execute (guides — not extra Python brakes)
 
 ## Start here
 
 | Page | Read when |
 | --- | --- |
-| [[2. How-it-works]] | You want the Specify → Verify flow |
-| [[3. Gates-and-guarantees]] | You want what gates block (and what they don't) |
-| [[4. Token-efficiency]] | You care about context cost |
-| [[5. Quick-start]] | You want a 10-minute first run |
-| [[6. FAQ]] | You have a concrete question |
+| [[How-it-works]] | You want the Specify → Verify flow |
+| [[Gates-and-guarantees]] | You want what gates block (and what they don't) |
+| [[Token-efficiency]] | You care about context cost |
+| [[Quick-start]] | You want a 10-minute first run |
+| [[FAQ]] | You have a concrete question |
 
 ## Links
 
