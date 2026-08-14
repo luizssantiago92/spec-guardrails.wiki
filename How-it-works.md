@@ -54,7 +54,7 @@ It **does** stop the agent from skipping the boring-but-important paperwork that
 
 ## Next
 
-- New here? → [[5. Quick-start]]  
-- Want the “stop rules”? → [[3. Gates-and-guarantees]]  
-- Care about cost? → [[4. Token-efficiency]]  
+- New here? → [[Quick-start]]  
+- Want the “stop rules”? → [[Gates-and-guarantees]]  
+- Care about cost? → [[Token-efficiency]]  
 - Back → [[Home]]
