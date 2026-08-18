@@ -1,5 +1,3 @@
-# FAQ
-
 ## What is this package, in plain language?
 
 A **seatbelt for AI coding agents**. It makes them write down the plan, build against that plan, and prove the work before calling it done—so you get fewer half-finished “looks good” moments.
@@ -70,6 +68,10 @@ Yes at a high level: ask your agent to **install the harness**, then to **specif
 3. [How it works](How-it-works)  
 
 Then [Gates](Gates-and-guarantees) / [Tokens](Token-efficiency) when you care about guarantees or cost.
+
+## How do I use this with frontend or backend skills?
+
+This harness is stack-agnostic. Optional floor maps live in [`@luizsantiago/agentic-fullstack`](https://www.npmjs.com/package/@luizsantiago/agentic-fullstack): one Execute manual per layer, one layer per task. Pairing contract: [Companion: Agentic Fullstack](Companion-agentic-fullstack).
 
 ## Something broken or unclear?
 
